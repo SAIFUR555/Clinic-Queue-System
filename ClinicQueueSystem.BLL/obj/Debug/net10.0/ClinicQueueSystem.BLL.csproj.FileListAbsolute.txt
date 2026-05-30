@@ -1,0 +1,15 @@
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\bin\Debug\net10.0\ClinicQueueSystem.BLL.deps.json
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\bin\Debug\net10.0\ClinicQueueSystem.BLL.dll
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\bin\Debug\net10.0\ClinicQueueSystem.BLL.pdb
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\bin\Debug\net10.0\ClinicQueueSystem.DAL.dll
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\bin\Debug\net10.0\ClinicQueueSystem.DAL.pdb
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\obj\Debug\net10.0\ClinicQueueSystem.BLL.csproj.AssemblyReference.cache
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\obj\Debug\net10.0\ClinicQueueSystem.BLL.GeneratedMSBuildEditorConfig.editorconfig
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\obj\Debug\net10.0\ClinicQueueSystem.BLL.AssemblyInfoInputs.cache
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\obj\Debug\net10.0\ClinicQueueSystem.BLL.AssemblyInfo.cs
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\obj\Debug\net10.0\ClinicQueueSystem.BLL.csproj.CoreCompileInputs.cache
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\obj\Debug\net10.0\ClinicQu.957F9598.Up2Date
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\obj\Debug\net10.0\ClinicQueueSystem.BLL.dll
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\obj\Debug\net10.0\refint\ClinicQueueSystem.BLL.dll
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\obj\Debug\net10.0\ClinicQueueSystem.BLL.pdb
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.BLL\obj\Debug\net10.0\ref\ClinicQueueSystem.BLL.dll

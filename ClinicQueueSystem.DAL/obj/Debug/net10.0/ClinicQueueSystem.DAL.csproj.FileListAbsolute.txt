@@ -1,0 +1,14 @@
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\bin\Debug\net10.0\ClinicQueueSystem.DAL.deps.json
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\bin\Debug\net10.0\ClinicQueueSystem.DAL.runtimeconfig.json
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\bin\Debug\net10.0\ClinicQueueSystem.DAL.dll
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\bin\Debug\net10.0\ClinicQueueSystem.DAL.pdb
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\obj\Debug\net10.0\ClinicQueueSystem.DAL.csproj.AssemblyReference.cache
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\obj\Debug\net10.0\ClinicQueueSystem.DAL.GeneratedMSBuildEditorConfig.editorconfig
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\obj\Debug\net10.0\ClinicQueueSystem.DAL.AssemblyInfoInputs.cache
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\obj\Debug\net10.0\ClinicQueueSystem.DAL.AssemblyInfo.cs
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\obj\Debug\net10.0\ClinicQueueSystem.DAL.csproj.CoreCompileInputs.cache
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\obj\Debug\net10.0\ClinicQueueSystem.DAL.dll
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\obj\Debug\net10.0\refint\ClinicQueueSystem.DAL.dll
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\obj\Debug\net10.0\ClinicQueueSystem.DAL.pdb
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\obj\Debug\net10.0\ClinicQueueSystem.DAL.genruntimeconfig.cache
+F:\saif.exe\11th Sem\MID\DOT net\Lab\ClinicQueueSystem.DAL\obj\Debug\net10.0\ref\ClinicQueueSystem.DAL.dll
